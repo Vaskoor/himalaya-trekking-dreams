@@ -1,5 +1,9 @@
 # Development Log
 
+## 2026-03-22
+
+- feat: permit gating before in_progress
+
 ## 2026-03-12
 
 - feat: trekking-season advisories per region
