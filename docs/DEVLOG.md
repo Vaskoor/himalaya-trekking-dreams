@@ -1,5 +1,9 @@
 # Development Log
 
+## 2026-03-28
+
+- feat: tiered cancellation refunds
+
 ## 2026-03-22
 
 - feat: permit gating before in_progress
