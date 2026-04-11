@@ -1,18 +1,13 @@
 # Changelog
 
-All notable changes to this project will be documented in this file.
-
-## [Unreleased]
+## Unreleased — May 2026
 
 ### Added
-- Initial project setup
-- Core functionality implementation
-- Database schema and migrations
-- CI/CD pipeline configuration
+- Weather service with trailhead forecasts, caching and season advisories
+- Booking state machine with permit gating and refund tiers
+- README rewritten as a plain professional reference
 
-### Changed
-- README documentation updates
-- Dependency version updates
+## 2026-06-09
 
-### Fixed
-- Minor bug fixes and improvements
+### Added
+- Initial release: treks, regions, peaks, activities, bookings, blog
