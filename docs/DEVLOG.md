@@ -1,5 +1,9 @@
 # Development Log
 
+## 2026-04-26
+
+- fix: weather cache keys include the region
+
 ## 2026-03-28
 
 - feat: tiered cancellation refunds
