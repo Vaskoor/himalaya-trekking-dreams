@@ -1,5 +1,9 @@
 # Development Log
 
+## 2026-05-04
+
+- fix: cancellation rule allows pending bookings anytime
+
 ## 2026-04-26
 
 - fix: weather cache keys include the region
